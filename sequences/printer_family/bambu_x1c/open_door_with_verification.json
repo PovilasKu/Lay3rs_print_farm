@@ -36,9 +36,9 @@
         "name": "get_ready_to_cling_to_door",
         "frame": "tcp",
         "delta": [
-          60,
-          46,
-          -45,
+          65,
+          44,
+          0,
           0,
           0,
           0
@@ -54,7 +54,7 @@
         "delta": [
           0,
           0,
-          -20,
+          -70,
           0,
           0,
           0
@@ -68,8 +68,8 @@
         "name": "door_pull",
         "frame": "tcp",
         "delta": [
-          -7,
-          -50,
+          -55,
+          -160,
           0,
           0,
           0,
@@ -86,40 +86,24 @@
         "delta": [
           0,
           0,
-          30,
-          0,
-          0,
-          0
-        ],
-        "vel": 80,
-        "acc": 20,
-        "ovl": 100
-      },
-      {
-        "type": "local_cart",
-        "name": "go__lower_to_get_ready_to_open_door",
-        "frame": "tcp",
-        "delta": [
-          0,
-          -20,
-          -150,
-          0,
-          0,
-          0
-        ],
-        "vel": 80,
-        "acc": 20,
-        "ovl": 100
-      },
-      {
-        "type": "local_cart",
-        "name": "scooch_to_side_to_get_ready_to_open_door",
-        "frame": "tcp",
-        "delta": [
-          110,
           50,
           0,
           0,
+          0
+        ],
+        "vel": 80,
+        "acc": 20,
+        "ovl": 100
+      },
+      {
+        "type": "local_cart",
+        "name": "go_right_to_get_ready_to_open_door",
+        "frame": "tcp",
+        "delta": [
+          220,
+          0,
+          0,
+          0,
           0,
           0
         ],
@@ -128,14 +112,15 @@
         "ovl": 100
       },
       {
-        "type": "local_joint",
-        "name": "turn_J5_to_get_ready_to_open_door",
-        "delta_joints": [
+        "type": "local_cart",
+        "name": "scooch_to_front_to_get_ready_to_open_door",
+        "frame": "tcp",
+        "delta": [
+          0,
+          40,
           0,
           0,
           0,
-          0,
-          -22,
           0
         ],
         "vel": 80,
@@ -147,41 +132,11 @@
         "name": "open_door",
         "frame": "tcp",
         "delta": [
-          -340,
-          -150,
-          0,
-          0,
-          0,
-          0
-        ],
-        "vel": 80,
-        "acc": 20,
-        "ovl": 100
-      },
-      {
-        "type": "local_cart",
-        "name": "step_back_to_clear_door",
-        "delta": [
-          0,
-          -200,
-          0,
-          0,
-          0,
-          0
-        ],
-        "vel": 80,
-        "acc": 20,
-        "ovl": 100
-      },
-      {
-        "type": "local_joint",
-        "name": "unturn_J5",
-        "delta_joints": [
+          -260,
           0,
           0,
           0,
           0,
-          22,
           0
         ],
         "vel": 80,
