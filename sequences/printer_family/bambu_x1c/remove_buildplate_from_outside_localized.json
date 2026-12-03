@@ -19,8 +19,8 @@
     "name": "line_up_with_buildplate",
     "delta": [
       -43,
-      98,
-      -237.75,
+      100,
+      -264,
       0,
       0,
       0
@@ -31,12 +31,12 @@
   },
   {
     "type": "local_cart",
-    "name": "tilt a bit",
+    "name": "front",
     "delta": [
       0,
+      10,
       0,
-      3,
-      -1.5,
+      0,
       0,
       0
     ],
@@ -46,28 +46,13 @@
   },
   {
     "type": "local_cart",
-    "name": "go insided tilted",
-    "delta": [
-      0,
-      15,
-      0,
-      0,
-      0,
-      0
-    ],
-    "vel": 80,
-    "acc": 20,
-    "ovl": 100
-  },
-    {
-    "type": "local_cart",
-    "name": "un-tilt a bit",
+    "name": "go up slanted",
     "delta": [
       0,
       0,
-      -3,
-      1.5,
+      50,
       0,
+      -6,
       0
     ],
     "vel": 80,
@@ -96,13 +81,13 @@
   },
   {
     "type": "local_cart",
-    "name": "go_into_buildplates_deep_end",
+    "name": "level_the_plate",
     "delta": [
       0,
-      133,
+      50,
       0,
-      0,
-      0,
+      -8,
+      6,
       0
     ],
     "vel": 80,
@@ -111,25 +96,10 @@
   },
   {
     "type": "local_cart",
-    "name": "twist_to_get_good_grip_on_buildplate",
+    "name": "go_deeper",
     "delta": [
       0,
-      0,
-      0,
-      -2,
-      0,
-      0
-    ],
-    "vel": 80,
-    "acc": 20,
-    "ovl": 100
-  },
-  {
-    "type": "local_cart",
-    "name": "move_gripper_into_position_to_get_good_grip_on_buildplate",
-    "delta": [
-      0,
-      9,
+      100,
       0,
       0,
       0,
@@ -151,61 +121,16 @@
   },
   {
     "type": "local_cart",
-    "name": "lift_buildplate_up",
+    "name": "get_buildplate_out",
     "delta": [
       0,
+      -300,
       0,
-      10,
-      0,
+      8,
       0,
       0
     ],
     "vel": 40,
-    "acc": 20,
-    "ovl": 100
-  },
-  {
-    "type": "local_cart",
-    "name": "twist_to_get_good_grip_on_buildplate_again",
-    "delta": [
-      0,
-      0,
-      0,
-      10,
-      0,
-      0
-    ],
-    "vel": 80,
-    "acc": 20,
-    "ovl": 100
-  },
-  {
-    "type": "local_cart",
-    "name": "extract_buildplate",
-    "delta": [
-      0,
-      -300,
-      10,
-      0,
-      0,
-      0
-    ],
-    "vel": 80,
-    "acc": 20,
-    "ovl": 100
-  },
-  {
-    "type": "local_cart",
-    "name": "move_farther_back",
-    "delta": [
-      0,
-      -200,
-      100,
-      0,
-      0,
-      0
-    ],
-    "vel": 80,
     "acc": 20,
     "ovl": 100
   },
