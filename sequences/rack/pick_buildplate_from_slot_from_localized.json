@@ -23,24 +23,9 @@
     "type": "line_tcp",
     "name": "go_into_rack_to_pick_up_new_buildplate",
     "delta": [
-      -8,
-      412,
       0,
+      420,
       0,
-      0,
-      0
-    ],
-    "vel": 80,
-    "acc": 100,
-    "ovl": 100
-  },
-  {
-    "type": "line_tcp",
-    "name": "prepare_to_grip_new_buildplate",
-    "delta": [
-      0,
-      0,
-      18,
       0,
       0,
       0
@@ -64,8 +49,8 @@
     "name": "pull_out_of_rack_with_new_buildplate",
     "delta": [
       0,
-      -465,
-      30,
+      -460,
+      0,
       0,
       0,
       0
